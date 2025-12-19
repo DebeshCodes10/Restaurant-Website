@@ -1,0 +1,95 @@
+body{
+    font-family: sans-serif, arial;
+    padding: 20px;
+}
+
+nav a{
+    margin-right: 10px;
+    text-decoration: none;
+    color: darkred;
+    font-weight: bold;
+}
+
+nav{
+    background-color: #f5f5f5;
+    padding: 10px 20px;
+    position: sticky;
+    top: 0;
+}
+
+section{
+    margin-top: 30px;
+}
+
+.hero{
+    background-color: #8b0000;
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.hero h1{
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.hero p{
+    font-size: 18px;
+}
+
+.hero img{
+    margin-top: 20px;
+    max-width: 300px;
+    width: 100%;
+    border-radius: 10px;
+}
+
+.menu-item{
+    border-bottom: 1px solid #ccc;
+    padding: 10px 0;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.menu-item img{
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.menu-item h3{
+    margin: 0;
+}
+
+.menu-item span{
+    font-weight: bold;
+    color: darkred;
+}
+
+@media (max-width= 600px){
+    .menu-item{
+        flex-direction: column;
+        align-self: flex-start;
+    }
+
+    .menu-item img{
+        width: 100%;
+        height: auto;
+    }
+}
+
+#contacts{
+    margin-top: 40px;
+    padding: 20px 0;
+}
+
+footer{
+    background-color: #f5f5f5;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 30px;
+    font-size: 14px;
+    color: #555;
+}
